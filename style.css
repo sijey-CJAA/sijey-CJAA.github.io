@@ -93,4 +93,55 @@ body.dark-mode .text-gray {
   .school-work-img-container {
     height: 300px;
   }
-}
+}
+
+/* Certificate Framed Items - Uniform Landscape Format */
+.cert-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0 10px 24px -4px rgba(0, 0, 0, 0.08), 0 4px 8px -2px rgba(0, 0, 0, 0.04);
+  background: #ffffff;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  display: block;
+  cursor: pointer;
+}
+
+.cert-frame:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px -6px rgba(0, 0, 0, 0.16), 0 8px 16px -4px rgba(0, 0, 0, 0.08);
+  border-color: rgba(0, 120, 215, 0.4);
+}
+
+.cert-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.cert-frame:hover img {
+  transform: scale(1.03);
+}
+
+/* Specific centering for portrait certificate to capture the main award text in landscape crop */
+.cert-frame img.cert-algo {
+  object-position: center 32%;
+}
+
+/* Dark mode for certificates */
+body.dark-mode .cert-frame {
+  background: #1c1c1f;
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 28px -4px rgba(0, 0, 0, 0.6);
+}
+
+body.dark-mode .cert-frame:hover {
+  border-color: rgba(0, 120, 215, 0.6);
+  box-shadow: 0 18px 36px -6px rgba(0, 0, 0, 0.8), 0 0 18px rgba(0, 120, 215, 0.25);
+}

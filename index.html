@@ -493,63 +493,49 @@
               style="background: linear-gradient(135deg, #ffffff, #eaf6ff);">
               <div class="card-body p-4">
                 <h2 class="fw-semibold text-primary mb-3">Certificates</h2>
-                <div class="row g-4 mt-2">
-                  <!-- Certificate 1 -->
+                <div class="row g-4 mt-2 justify-content-center">
+                  <!-- Certificate 1: Algorithms to Integration -->
                   <div class="col-md-4">
-                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden"
-                      style="background: linear-gradient(135deg, #ffffff, #eaf6ff);">
+                    <div class="cert-frame" data-bs-toggle="modal" data-bs-target="#certModal"
+                      data-cert-src="pics/Certificates/CERT_ALGO_TO_INTE-1.png"
+                      data-cert-title="Algorithms to Integration" title="Click to view full certificate">
                       <img src="pics/Certificates/CERT_ALGO_TO_INTE-1.png" alt="Algorithms to Integration Certificate"
-                        style="width:100%; height:280px; object-fit:cover;">
-                      <div class="card-body text-center py-3">
-                        <h6 class="fw-semibold text-primary mb-1">Algorithms to Integration</h6>
-
-                      </div>
+                        class="cert-algo" loading="lazy">
                     </div>
                   </div>
-                  <!-- Certificate 2 -->
+                  <!-- Certificate 2: Data Science with Python -->
                   <div class="col-md-4">
-                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden"
-                      style="background: linear-gradient(135deg, #ffffff, #eaf6ff);">
+                    <div class="cert-frame" data-bs-toggle="modal" data-bs-target="#certModal"
+                      data-cert-src="pics/Certificates/CERT_DATA_SCIENCE_PYTHON-1.png"
+                      data-cert-title="Data Science with Python" title="Click to view full certificate">
                       <img src="pics/Certificates/CERT_DATA_SCIENCE_PYTHON-1.png"
-                        alt="Data Science with Python Certificate" style="width:100%; height:280px; object-fit:cover;">
-                      <div class="card-body text-center py-3">
-                        <h6 class="fw-semibold text-primary mb-1">Data Science with Python</h6>
-
-                      </div>
+                        alt="Data Science with Python Certificate" loading="lazy">
                     </div>
                   </div>
-                  <!-- Certificate 3 -->
+                  <!-- Certificate 3: Seminar: A-SYS -->
                   <div class="col-md-4">
-                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden"
-                      style="background: linear-gradient(135deg, #ffffff, #eaf6ff);">
+                    <div class="cert-frame" data-bs-toggle="modal" data-bs-target="#certModal"
+                      data-cert-src="pics/Certificates/CERT_SEMINAR_A-SYS.jpg" data-cert-title="Seminar: A-SYS"
+                      title="Click to view full certificate">
                       <img src="pics/Certificates/CERT_SEMINAR_A-SYS.jpg" alt="Seminar A-SYS Certificate"
-                        style="width:100%; height:280px; object-fit:cover;">
-                      <div class="card-body text-center py-3">
-                        <h6 class="fw-semibold text-primary mb-1">Seminar: A-SYS</h6>
-
-                      </div>
+                        loading="lazy">
                     </div>
                   </div>
-                  <!-- Certificate 4 -->
+                  <!-- Certificate 4: UCTF Certificate -->
                   <div class="col-md-4">
-                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden"
-                      style="background: linear-gradient(135deg, #ffffff, #eaf6ff);">
-                      <img src="pics/Certificates/UCTF_CERT.png" alt="UCTF Certificate"
-                        style="width:100%; height:280px; object-fit:cover;">
-                      <div class="card-body text-center py-3">
-                        <h6 class="fw-semibold text-primary mb-1">UCTF Certificate</h6>
-                      </div>
+                    <div class="cert-frame" data-bs-toggle="modal" data-bs-target="#certModal"
+                      data-cert-src="pics/Certificates/UCTF_CERT.png" data-cert-title="UCTF Certificate"
+                      title="Click to view full certificate">
+                      <img src="pics/Certificates/UCTF_CERT.png" alt="UCTF Certificate" loading="lazy">
                     </div>
                   </div>
-                  <!-- Certificate 5 -->
+                  <!-- Certificate 5: Career Boost with AI -->
                   <div class="col-md-4">
-                    <div class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden"
-                      style="background: linear-gradient(135deg, #ffffff, #eaf6ff);">
+                    <div class="cert-frame" data-bs-toggle="modal" data-bs-target="#certModal"
+                      data-cert-src="pics/Certificates/careerboostwithai.png" data-cert-title="Career Boost with AI"
+                      title="Click to view full certificate">
                       <img src="pics/Certificates/careerboostwithai.png" alt="Career Boost with AI Certificate"
-                        style="width:100%; height:280px; object-fit:cover;">
-                      <div class="card-body text-center py-3">
-                        <h6 class="fw-semibold text-primary mb-1">Career Boost with AI</h6>
-                      </div>
+                        loading="lazy">
                     </div>
                   </div>
                 </div>
@@ -695,6 +681,24 @@
         </div>
       </div>
     </div>
+
+    <!-- Certificate Preview Modal -->
+    <div class="modal fade" id="certModal" tabindex="-1" aria-labelledby="certModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 rounded-4 shadow-lg overflow-hidden"
+          style="background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px);">
+          <div class="modal-header border-0 pb-0">
+            <h5 class="modal-title fw-semibold text-primary" id="certModalLabel">Certificate Preview</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body text-center p-3">
+            <img id="certModalImg" src="" alt="Certificate Preview" class="img-fluid rounded-3 shadow-sm"
+              style="max-height: 80vh; width: auto; object-fit: contain;">
+          </div>
+        </div>
+      </div>
+    </div>
+
     <script src="script.js" defer></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
