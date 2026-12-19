@@ -31,4 +31,29 @@ document.addEventListener('DOMContentLoaded', () => {
       toggleBtn.click();
     }
   });
+
+  const certModal = document.getElementById('certModal');
+  const certModalImg = document.getElementById('certModalImg');
+  const certModalLabel = document.getElementById('certModalLabel');
+
+  if (certModal && certModalImg && certModalLabel) {
+    certModal.addEventListener('show.bs.modal', event => {
+      const certFrame = event.relatedTarget;
+      if (!certFrame) return;
+
+      const certSrc = certFrame.dataset.certSrc;
+      const certTitle = certFrame.dataset.certTitle || 'Certificate Preview';
+
+      certModalLabel.textContent = certTitle;
+      certModalImg.alt = certTitle;
+      certModalImg.removeAttribute('src');
+      certModalImg.src = certSrc;
+    });
+
+    certModal.addEventListener('hidden.bs.modal', () => {
+      certModalLabel.textContent = 'Certificate Preview';
+      certModalImg.alt = 'Certificate Preview';
+      certModalImg.removeAttribute('src');
+    });
+  }
 });
